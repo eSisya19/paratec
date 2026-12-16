@@ -1,1 +1,1 @@
-https://jobcards.vercel.app/login
+https://jobcards.cryon-tech.com/login
